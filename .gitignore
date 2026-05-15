@@ -1,4 +1,5 @@
 .venv/
+.env/
 .matplotlib/
 __pycache__/
 *.py[cod]
